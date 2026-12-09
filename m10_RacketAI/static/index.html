@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RacketAI - 배드민턴 라켓 맞춤 추천 챗봇</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-page: #f1f5f9;
+            --bg-card: #ffffff;
+            --primary: #0f766e;         /* 배드민턴 코트 딥 그린 */
+            --primary-hover: #0d625b;
+            --primary-light: #f0fdfa;
+            --accent: #84cc16;          /* 셔틀콕 형광 라임 포인트 */
+            --text-main: #0f172a;
+            --text-sub: #475569;
+            --text-muted: #94a3b8;
+            --border: #e2e8f0;
+            --shadow: 0 12px 32px -4px rgba(15, 23, 42, 0.08), 0 4px 12px -2px rgba(15, 23, 42, 0.04);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .chat-container {
+            width: 100%;
+            max-width: 720px;
+            height: 86vh;
+            max-height: 820px;
+            background: var(--bg-card);
+            border-radius: 24px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* 상단 헤더 */
+        .chat-header {
+            background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
+            color: #ffffff;
+            padding: 20px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .bot-avatar-header {
+            width: 44px;
+            height: 44px;
+            background: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+        }
+
+        .header-title h1 {
+            font-size: 18px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 3px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .header-title h1 span {
+            font-size: 12px;
+            font-weight: 500;
+            background: rgba(255, 255, 255, 0.18);
+            padding: 2px 8px;
+            border-radius: 6px;
+        }
+
+        .header-title p {
+            font-size: 12.5px;
+            color: rgba(255, 255, 255, 0.82);
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(0, 0, 0, 0.22);
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 500;
+            color: #ecfdf5;
+            white-space: nowrap;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: var(--accent);
+            box-shadow: 0 0 8px var(--accent);
+        }
+
+        /* 메인 대화 영역 */
+        .chat-body {
+            flex: 1;
+            padding: 24px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            background-color: #f8fafc;
+        }
+
+        .chat-body::-webkit-scrollbar {
+            width: 6px;
+        }
+        .chat-body::-webkit-scrollbar-thumb {
+            background-color: #cbd5e1;
+            border-radius: 999px;
+        }
+
+        .message-row {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .bot-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 12px;
+            background-color: var(--primary-light);
+            border: 1px solid #ccfbf1;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .message-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            max-width: calc(100% - 48px);
+        }
+
+        .sender-name {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-sub);
+            margin-left: 4px;
+        }
+
+        .bubble {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 4px 18px 18px 18px;
+            padding: 16px 20px;
+            font-size: 14.5px;
+            line-height: 1.72;
+            color: var(--text-main);
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+        }
+
+        .welcome-bubble {
+            background: var(--primary-light);
+            border-color: #99f6e4;
+        }
+
+        /* app.js에서 텍스트가 꽂히는 #answer 영역 */
+        #answer {
+            white-space: pre-wrap;
+            word-break: keep-all;
+            min-height: 24px;
+        }
+
+        /* 상태 텍스트 (#status) */
+        #status {
+            font-size: 12.5px;
+            color: var(--primary);
+            font-weight: 500;
+            margin-left: 4px;
+            min-height: 18px;
+        }
+
+        /* 하단 입력 영역 */
+        .input-wrapper {
+            padding: 16px 24px 20px;
+            background: var(--bg-card);
+            border-top: 1px solid var(--border);
+        }
+
+        .input-area {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 16px;
+            padding: 6px 8px 6px 16px;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .input-area:focus-within {
+            border-color: var(--primary);
+            background: #ffffff;
+            box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+        }
+
+        #question-input {
+            flex: 1;
+            border: none;
+            background: transparent;
+            font-family: inherit;
+            font-size: 14.5px;
+            color: var(--text-main);
+            outline: none;
+            padding: 8px 0;
+        }
+
+        #question-input::placeholder {
+            color: var(--text-muted);
+        }
+
+        #send-button {
+            background-color: var(--primary);
+            color: #ffffff;
+            border: none;
+            border-radius: 12px;
+            padding: 10px 18px;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: background-color 0.15s, transform 0.1s;
+            white-space: nowrap;
+        }
+
+        #send-button:hover {
+            background-color: var(--primary-hover);
+        }
+
+        #send-button:active {
+            transform: scale(0.98);
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 0;
+            }
+            .chat-container {
+                height: 100vh;
+                max-height: none;
+                border-radius: 0;
+                border: none;
+            }
+            .status-badge {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="chat-container">
+        <!-- 헤더 -->
+        <header class="chat-header">
+            <div class="header-left">
+                <div class="bot-avatar-header">🏸</div>
+                <div class="header-title">
+                    <h1>RacketAI</h1>
+                    <p>구력 · 플레이 스타일 · 예산 · 손목 부담 맞춤 추천</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- 대화 본문 -->
+        <main class="chat-body">
+            <!-- 웰컴 메시지 -->
+            <div class="message-row">
+                <div class="bot-icon">🏸</div>
+                <div class="message-content">
+                    <span class="sender-name">RacketAI</span>
+                    <div class="bubble welcome-bubble">안녕하세요! 배드민턴 전문 피팅 챗봇 <strong>RacketAI</strong>입니다. 😊
+구력, 주로 구사하는 플레이 스타일(공격형/수비형/올라운드), 예산, 손목 통증 여부 등을 알려주시면 최적의 라켓을 추천해 드립니다.</div>
+                </div>
+            </div>
+
+            <!-- 서버 응답 말풍선 (기존 app.js의 #status, #answer 연동 유지) -->
+            <div class="message-row">
+                <div class="bot-icon">📋</div>
+                <div class="message-content">
+                    <span class="sender-name">RacketAI 추천 결과</span>
+                    <p id="status">질문을 입력하고 전송해 주세요.</p>
+                    <div class="bubble">
+                        <div id="answer">여기에 RacketAI의 맞춤 라켓 분석 및 추천 결과가 표시됩니다.</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- 입력창 -->
+        <div class="input-wrapper">
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="question-input"
+                    placeholder="RacketAI에게 조건을 알려주세요 (예: 구력 6개월, 손목 보호, 10만 원대)"
+                    autocomplete="off"
+                >
+                <button id="send-button" type="button">
+                    <span>추천받기</span>
+                    <span>➤</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

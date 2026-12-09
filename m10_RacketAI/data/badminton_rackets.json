@@ -1,0 +1,602 @@
+[
+    {
+        "RACKET NAME": "Babolat Speedlighter",
+        "WEIGHT": "5U (75-79g)",
+        "BALANCE": "Head Light",
+        "FLEX": "",
+        "GRIP SIZES": "G4",
+        "PRICE BAND": "under $50",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Victor Ultramate 6",
+        "WEIGHT": "Strung 93g",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G3",
+        "PRICE BAND": "under $50",
+        "PLAY STYLE": "Beginner / Recreational",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Carlton Aeroblade 5000",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4",
+        "PRICE BAND": "under $50",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Victor Wavetec Magan 5",
+        "WEIGHT": "Strung 92g",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Stiff",
+        "GRIP SIZES": "G3",
+        "PRICE BAND": "under $50",
+        "PLAY STYLE": "Beginner / Recreational",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Yonex Nanoflare 001 Ability",
+        "WEIGHT": "5U (78g)",
+        "BALANCE": "Head Light",
+        "FLEX": "Hi-Flex",
+        "GRIP SIZES": "G4, G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Yonex Nanoflare 001 Feel",
+        "WEIGHT": "5U (78g)",
+        "BALANCE": "Head Light",
+        "FLEX": "Hi-Flex",
+        "GRIP SIZES": "G4, G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Yonex Nanoflare 001 Clear",
+        "WEIGHT": "5U (78g)",
+        "BALANCE": "Head Light",
+        "FLEX": "Hi-Flex",
+        "GRIP SIZES": "G4, G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Yonex Astrox 01 Ability",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Hi-Flex",
+        "GRIP SIZES": "G4, G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Yonex Astrox 01 Feel",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Hi-Flex",
+        "GRIP SIZES": "G4, G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Yonex Astrox 01 Clear",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Hi-Flex",
+        "GRIP SIZES": "G4, G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Carlton Velocitex V 210",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "",
+        "GRIP SIZES": "G4",
+        "PRICE BAND": "under $50",
+        "PLAY STYLE": "Beginner / Recreational",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Babolat Prime Junior",
+        "WEIGHT": "5U (75-79g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "",
+        "GRIP SIZES": "G4",
+        "PRICE BAND": "under $50",
+        "PLAY STYLE": "Beginner / Recreational",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Yonex Arcsaber 7 Play",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Hi-Flex",
+        "GRIP SIZES": "G4, G5, G6",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Control / All-round",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Yonex Astrox 99 Play",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4, G5, G6",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Victor Wavetec Magan 7",
+        "WEIGHT": "Strung 89g",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G3",
+        "PRICE BAND": "under $50",
+        "PLAY STYLE": "Beginner / Recreational",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Carlton Velocitex V 100 Indigo",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "",
+        "GRIP SIZES": "G4",
+        "PRICE BAND": "under $50",
+        "PLAY STYLE": "Beginner / Recreational",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Yonex Arcsaber 2 Feel",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Head Light",
+        "FLEX": "Hi-Flex",
+        "GRIP SIZES": "G4, G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Control / All-round",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Yonex Arcsaber 2 Clear",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Head Light",
+        "FLEX": "Hi-Flex",
+        "GRIP SIZES": "G4, G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Control / All-round",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Yonex Arcsaber 2 Ability",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Head Light",
+        "FLEX": "Hi-Flex",
+        "GRIP SIZES": "G4, G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Control / All-round",
+        "SKILL LEVEL": "Beginner"
+    },
+    {
+        "RACKET NAME": "Victor Auraspeed 30 H",
+        "WEIGHT": "4U (80-84g) / 5U (75-79g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Carlton Tru Storm Asi 200",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4",
+        "PRICE BAND": "under $50",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Intermediate"
+    },
+    {
+        "RACKET NAME": "Carlton Aeroblade 5000",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4",
+        "PRICE BAND": "under $50",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Carlton Tru Storm FS",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4",
+        "PRICE BAND": "under $50",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Intermediate"
+    },
+    {
+        "RACKET NAME": "Yonex Arcsaber 7 Play",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Hi-Flex",
+        "GRIP SIZES": "G4, G5, G6",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Control / All-round",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Yonex Astrox 99 Play",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4, G5, G6",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Victor Wavetec Magan 7",
+        "WEIGHT": "Strung 89g",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G3",
+        "PRICE BAND": "under $50",
+        "PLAY STYLE": "Beginner / Recreational",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Victor Auraspeed 30 H",
+        "WEIGHT": "4U (80-84g) / 5U (75-79g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Babolat X Feel Origin Lite",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Head Light",
+        "FLEX": "",
+        "GRIP SIZES": "G4",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Control / All-round",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Babolat Satelite Rise",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4",
+        "PRICE BAND": "under $50",
+        "PLAY STYLE": "Control / All-round",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Victor Thruster K 1 H",
+        "WEIGHT": "3U (85-89g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Stiff",
+        "GRIP SIZES": "G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Carlton Velocitex V 310",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "",
+        "GRIP SIZES": "G4",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Beginner / Recreational",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Yonex Nanoflare 1000 Play",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Head Light",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4, G5, G6",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Yonex Astrox 77 Play",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Hi-Flex",
+        "GRIP SIZES": "G4, G5, G6",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Yonex Arcsaber 11 Play",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4, G5, G6",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Control / All-round",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Yonex Nanoflare 700 Play",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Head Light",
+        "FLEX": "Hi-Flex",
+        "GRIP SIZES": "G4, G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Yonex Astrox 88 Play",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4, G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Yonex Nanoflare 800 Play",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Head Light",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4, G5, G6",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Carlton Vapour Trail 82",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Control / All-round",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Babolat Satelite Spire",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Control / All-round",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Li-Ning Windstorm 78 SL IV",
+        "WEIGHT": "5U (75-79g)",
+        "BALANCE": "Head Light",
+        "FLEX": "Medium",
+        "GRIP SIZES": "S2",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Beginner-Intermediate"
+    },
+    {
+        "RACKET NAME": "Victor Thruster K 1 H",
+        "WEIGHT": "3U (85-89g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Stiff",
+        "GRIP SIZES": "G5",
+        "PRICE BAND": "$50–100",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Li-Ning Tectonic 9",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Stiff",
+        "GRIP SIZES": "S2",
+        "PRICE BAND": "over $200",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Yonex Arcsaber 7 Tour",
+        "WEIGHT": "4U (83g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4, G5, G6",
+        "PRICE BAND": "$150–200",
+        "PLAY STYLE": "Control / All-round",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Yonex Astrox 77 Tour",
+        "WEIGHT": "3U (88g) / 4U (83g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G3, G4, G5, G6",
+        "PRICE BAND": "$150–200",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Yonex Arcsaber 11 Tour",
+        "WEIGHT": "3U (88g) / 4U (83g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Stiff",
+        "GRIP SIZES": "G3, G4, G5, G6",
+        "PRICE BAND": "$150–200",
+        "PLAY STYLE": "Control / All-round",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Li-Ning Halbertec 7000",
+        "WEIGHT": "3U (85-89g) / 4U (80-84g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "S5",
+        "PRICE BAND": "$100–150",
+        "PLAY STYLE": "Control / All-round",
+        "SKILL LEVEL": "Advanced"
+    },
+    {
+        "RACKET NAME": "Victor Auraspeed 98 K",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Stiff",
+        "GRIP SIZES": "G5",
+        "PRICE BAND": "$150–200",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Advanced"
+    },
+    {
+        "RACKET NAME": "Yonex Nanoflare 700 Tour",
+        "WEIGHT": "4U (83g) / 5U (78g)",
+        "BALANCE": "Head Light",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G4, G5, G6",
+        "PRICE BAND": "$150–200",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Yonex Astrox 88 S Tour",
+        "WEIGHT": "3U (88g) / 4U (83g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Stiff",
+        "GRIP SIZES": "G3, G4, G5, G6",
+        "PRICE BAND": "over $200",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Yonex Astrox 88 D Tour",
+        "WEIGHT": "3U (88g) / 4U (83g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Stiff",
+        "GRIP SIZES": "G3, G4, G5, G6",
+        "PRICE BAND": "$150–200",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Yonex Astrox 99 Tour",
+        "WEIGHT": "3U (88g) / 4U (83g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Stiff",
+        "GRIP SIZES": "G3, G4, G5, G6",
+        "PRICE BAND": "over $200",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Yonex Nanoflare 800 Tour",
+        "WEIGHT": "3U (88g) / 4U (83g)",
+        "BALANCE": "Head Light",
+        "FLEX": "Stiff",
+        "GRIP SIZES": "G3, G4, G5, G6",
+        "PRICE BAND": "$150–200",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Victor Auraspeed 80 X",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "G5",
+        "PRICE BAND": "$150–200",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Victor Thruster Ryuga",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Stiff",
+        "GRIP SIZES": "G5",
+        "PRICE BAND": "$150–200",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Yonex Astrox 100 Tour",
+        "WEIGHT": "3U (88g) / 4U (83g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Extra Stiff",
+        "GRIP SIZES": "G3, G4, G5, G6",
+        "PRICE BAND": "over $200",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Yonex Nanoflare 1000 Tour",
+        "WEIGHT": "3U (88g) / 4U (83g)",
+        "BALANCE": "Head Light",
+        "FLEX": "Extra Stiff",
+        "GRIP SIZES": "G3, G4, G5, G6",
+        "PRICE BAND": "over $200",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Li-Ning Axforce 80",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Medium",
+        "GRIP SIZES": "S2",
+        "PRICE BAND": "$150–200",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Advanced"
+    },
+    {
+        "RACKET NAME": "Victor Thruster F Ultra",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Head Heavy",
+        "FLEX": "Extra Stiff",
+        "GRIP SIZES": "G5",
+        "PRICE BAND": "over $200",
+        "PLAY STYLE": "Power / Attack",
+        "SKILL LEVEL": "Advanced"
+    },
+    {
+        "RACKET NAME": "Victor Auraspeed 100 X",
+        "WEIGHT": "4U (80-84g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Stiff",
+        "GRIP SIZES": "G5",
+        "PRICE BAND": "over $200",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Intermediate-Advanced"
+    },
+    {
+        "RACKET NAME": "Li-Ning Aeronaut 9000 C",
+        "WEIGHT": "3U (85-89g) / 4U (80-84g)",
+        "BALANCE": "Even Balance",
+        "FLEX": "Medium",
+        "GRIP SIZES": "S5, S6",
+        "PRICE BAND": "over $200",
+        "PLAY STYLE": "Speed / Defense",
+        "SKILL LEVEL": "Advanced"
+    }
+]
